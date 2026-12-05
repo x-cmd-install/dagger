@@ -14,7 +14,7 @@ x install dagger
 
 ## Code insight
 
-Total: **2,226,405** lines of code across **9325** files in the top 5 languages.
+Total: **2,226,410** lines of code across **9325** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `sdk/rust/v0.21.12` (2026-11-17)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 16,674 · **Forks**: 969 · **Open issues**: 3,826 · **Contributors**: 310
+- **Stars**: 16,674 · **Forks**: 969 · **Open issues**: 3,827 · **Contributors**: 310
 
 ## Totals (cumulative)
 
-- **Releases**: 975 · **Merged PRs**: 8029 · **Open PRs**: 150 · **Closed issues**: 3677 · **Open issues**: 149 · **Commits**: 17840
+- **Releases**: 975 · **Merged PRs**: 8031 · **Open PRs**: 152 · **Closed issues**: 3677 · **Open issues**: 150 · **Commits**: 17842
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 8 | 122 | 65 | 6 | 19 | 842 |
-| last60d | 2026-10-05 | 16 | 463 | 105 | 25 | 41 | 3057 |
-| 90d | 2026-09-05 | 24 | 762 | 136 | 43 | 64 | 4814 |
-| last180d | 2026-06-07 | 64 | 1140 | 143 | 126 | 109 | 6305 |
-| 360d | 2025-12-09 | 100 | 1706 | 145 | 256 | 149 | 7214 |
-| last720d | 2024-12-14 | 100 | 3124 | 150 | 765 | 149 | 8562 |
+| 30d | 2026-11-05 | 8 | 112 | 67 | 6 | 17 | 844 |
+| last60d | 2026-10-06 | 16 | 449 | 104 | 25 | 42 | 3059 |
+| 90d | 2026-09-06 | 24 | 762 | 137 | 41 | 64 | 4816 |
+| last180d | 2026-06-08 | 64 | 1138 | 145 | 126 | 109 | 6307 |
+| 360d | 2025-12-10 | 100 | 1705 | 147 | 256 | 150 | 7216 |
+| last720d | 2024-12-15 | 100 | 3126 | 152 | 764 | 150 | 8561 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for dagger lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:02:17Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:50:24Z._
