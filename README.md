@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,674 · **Forks**: 969 · **Open issues**: 3,827 · **Contributors**: 310
+- **Stars**: 16,677 · **Forks**: 970 · **Open issues**: 3,828 · **Contributors**: 310
 
 ## Totals (cumulative)
 
-- **Releases**: 975 · **Merged PRs**: 8031 · **Open PRs**: 152 · **Closed issues**: 3677 · **Open issues**: 150 · **Commits**: 17842
+- **Releases**: 975 · **Merged PRs**: 8031 · **Open PRs**: 151 · **Closed issues**: 3677 · **Open issues**: 151 · **Commits**: 17842
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 8 | 112 | 67 | 6 | 17 | 844 |
-| last60d | 2026-10-06 | 16 | 449 | 104 | 25 | 42 | 3059 |
-| 90d | 2026-09-06 | 24 | 762 | 137 | 41 | 64 | 4816 |
-| last180d | 2026-06-08 | 64 | 1138 | 145 | 126 | 109 | 6307 |
-| 360d | 2025-12-10 | 100 | 1705 | 147 | 256 | 150 | 7216 |
-| last720d | 2024-12-15 | 100 | 3126 | 152 | 764 | 150 | 8561 |
+| 30d | 2026-11-06 | 8 | 110 | 66 | 5 | 18 | 561 |
+| last60d | 2026-10-07 | 16 | 433 | 102 | 25 | 42 | 2589 |
+| 90d | 2026-09-07 | 24 | 755 | 135 | 41 | 65 | 4557 |
+| last180d | 2026-06-09 | 64 | 1129 | 144 | 125 | 110 | 6239 |
+| 360d | 2025-12-11 | 100 | 1704 | 146 | 251 | 151 | 7200 |
+| last720d | 2024-12-16 | 100 | 3114 | 151 | 761 | 151 | 8561 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for dagger lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:50:24Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:24:32Z._
