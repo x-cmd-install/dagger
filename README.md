@@ -14,15 +14,15 @@ x install dagger
 
 ## Code insight
 
-Total: **2,293,518** lines of code across **9572** files in the top 5 languages.
+Total: **2,295,914** lines of code across **9576** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,496,329 | 219,157 | 213,783 | 5302 |
+| Go | 1,498,981 | 219,562 | 214,031 | 5306 |
 | Json | 314,513 | 0 | 11 | 2562 |
 | JavaScript | 107,548 | 1,568 | 571 | 35 |
-| Python | 70,451 | 1,371 | 9,185 | 808 |
-| TypeScript | 62,072 | 34,830 | 16,130 | 865 |
+| Python | 70,391 | 1,371 | 9,184 | 808 |
+| TypeScript | 62,023 | 34,768 | 16,109 | 865 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `sdk/rust/v0.21.12` (2026-11-17)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-12
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 16,692 · **Forks**: 973 · **Open issues**: 3,848 · **Contributors**: 311
+- **Stars**: 16,691 · **Forks**: 973 · **Open issues**: 3,849 · **Contributors**: 311
 
 ## Totals (cumulative)
 
-- **Releases**: 975 · **Merged PRs**: 8087 · **Open PRs**: 181 · **Closed issues**: 3679 · **Open issues**: 169 · **Commits**: 18986
+- **Releases**: 975 · **Merged PRs**: 8093 · **Open PRs**: 188 · **Closed issues**: 3679 · **Open issues**: 170 · **Commits**: 19081
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 8 | 137 | 93 | 4 | 30 | 1622 |
-| last60d | 2026-10-12 | 16 | 414 | 130 | 27 | 57 | 3737 |
-| 90d | 2026-09-12 | 24 | 771 | 165 | 41 | 74 | 5705 |
-| last180d | 2026-06-14 | 48 | 1155 | 174 | 123 | 127 | 7387 |
-| 360d | 2025-12-16 | 100 | 1748 | 176 | 249 | 169 | 8348 |
-| last720d | 2024-12-21 | 100 | 3154 | 181 | 754 | 169 | 9680 |
+| 30d | 2026-11-12 | 8 | 140 | 103 | 3 | 31 | 1705 |
+| last60d | 2026-10-13 | 16 | 406 | 137 | 27 | 57 | 3832 |
+| 90d | 2026-09-13 | 24 | 776 | 172 | 41 | 75 | 5800 |
+| last180d | 2026-06-15 | 48 | 1159 | 180 | 122 | 128 | 7482 |
+| 360d | 2025-12-17 | 100 | 1752 | 183 | 248 | 170 | 8443 |
+| last720d | 2024-12-22 | 100 | 3160 | 188 | 754 | 170 | 9775 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for dagger lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:59:06Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:44:51Z._
