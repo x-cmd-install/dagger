@@ -14,15 +14,15 @@ x install dagger
 
 ## 代码洞察
 
-合计: **2,370,521** 行代码（覆盖前 5 种语言、共 **9826** 个文件）。
+合计: **2,372,139** 行代码（覆盖前 5 种语言、共 **9849** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 1,565,944 | 231,909 | 220,261 | 5535 |
-| Json | 314,832 | 0 | 11 | 2565 |
-| JavaScript | 107,548 | 1,568 | 571 | 35 |
-| Python | 72,912 | 1,408 | 9,468 | 819 |
-| TypeScript | 64,173 | 35,762 | 16,601 | 872 |
+| Go | 1,566,815 | 232,125 | 220,345 | 5542 |
+| Json | 315,271 | 0 | 11 | 2573 |
+| JavaScript | 107,568 | 1,569 | 573 | 37 |
+| Python | 72,957 | 1,408 | 9,477 | 822 |
+| TypeScript | 64,264 | 35,762 | 16,605 | 875 |
 
 ## OpenSSF Scorecard 评分
 
@@ -42,41 +42,41 @@ x install dagger
 
 ## 发布
 
-- **最新版本**: `sdk/rust/v0.21.12` (2026-11-17)
-- **最近提交**: 2026-12-19
+- **最新版本**: `v1.0.0` (2026-12-21)
+- **最近提交**: 2026-12-22
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 16,719 · **Fork**: 978 · **开放 issue**: 3,869 · **贡献者**: 312
+- **Star**: 16,773 · **Fork**: 986 · **开放 issue**: 3,869 · **贡献者**: 313
 
 ## 累计统计
 
-- **发布数**: 975 · **已合并 PR**: 8184 · **开放 PR**: 193 · **已关闭 issue**: 3688 · **开放 issue**: 181 · **提交数**: 19729
+- **发布数**: 983 · **已合并 PR**: 8191 · **开放 PR**: 205 · **已关闭 issue**: 3688 · **开放 issue**: 181 · **提交数**: 19744
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 174 | 110 | 7 | 41 | 821 |
-| last60d | 2026-10-22 | 8 | 400 | 138 | 23 | 69 | 3746 |
-| 90d | 2026-09-22 | 24 | 767 | 166 | 37 | 85 | 5421 |
-| last180d | 2026-06-24 | 40 | 1201 | 185 | 124 | 136 | 8014 |
-| 360d | 2025-12-26 | 100 | 1834 | 188 | 255 | 181 | 9070 |
-| last720d | 2024-12-31 | 100 | 3247 | 193 | 754 | 181 | 10421 |
+| 30d | 2026-11-22 | 8 | 179 | 122 | 7 | 41 | 838 |
+| last60d | 2026-10-23 | 16 | 396 | 149 | 22 | 69 | 3763 |
+| 90d | 2026-09-23 | 32 | 760 | 176 | 37 | 85 | 5438 |
+| last180d | 2026-06-25 | 48 | 1205 | 197 | 124 | 136 | 8031 |
+| 360d | 2025-12-27 | 100 | 1840 | 200 | 254 | 181 | 9087 |
+| last720d | 2025-01-01 | 100 | 3253 | 205 | 754 | 181 | 10436 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/dagger/dagger/releases/download/v0.21.12/checksums.txt) | 707 B | `other` |
-| [dagger_v0.21.12_darwin_amd64.tar.gz](https://github.com/dagger/dagger/releases/download/v0.21.12/dagger_v0.21.12_darwin_amd64.tar.gz) | 21.6 MiB | `native/darwin/x64` |
-| [dagger_v0.21.12_darwin_arm64.tar.gz](https://github.com/dagger/dagger/releases/download/v0.21.12/dagger_v0.21.12_darwin_arm64.tar.gz) | 20.3 MiB | `native/darwin/arm64` |
-| [dagger_v0.21.12_linux_amd64.tar.gz](https://github.com/dagger/dagger/releases/download/v0.21.12/dagger_v0.21.12_linux_amd64.tar.gz) | 21.2 MiB | `native/linux/x64` |
-| [dagger_v0.21.12_linux_arm64.tar.gz](https://github.com/dagger/dagger/releases/download/v0.21.12/dagger_v0.21.12_linux_arm64.tar.gz) | 19.5 MiB | `native/linux/arm64` |
-| [dagger_v0.21.12_linux_armv7.tar.gz](https://github.com/dagger/dagger/releases/download/v0.21.12/dagger_v0.21.12_linux_armv7.tar.gz) | 19.9 MiB | `native/linux/arm` |
-| [dagger_v0.21.12_windows_amd64.zip](https://github.com/dagger/dagger/releases/download/v0.21.12/dagger_v0.21.12_windows_amd64.zip) | 21.7 MiB | `native/win/x64` |
-| [dagger_v0.21.12_windows_arm64.zip](https://github.com/dagger/dagger/releases/download/v0.21.12/dagger_v0.21.12_windows_arm64.zip) | 19.7 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/dagger/dagger/releases/download/v1.0.0/checksums.txt) | 693 B | `other` |
+| [dagger_v1.0.0_darwin_amd64.tar.gz](https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_darwin_amd64.tar.gz) | 33.0 MiB | `native/darwin/x64` |
+| [dagger_v1.0.0_darwin_arm64.tar.gz](https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_darwin_arm64.tar.gz) | 30.6 MiB | `native/darwin/arm64` |
+| [dagger_v1.0.0_linux_amd64.tar.gz](https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_linux_amd64.tar.gz) | 32.5 MiB | `native/linux/x64` |
+| [dagger_v1.0.0_linux_arm64.tar.gz](https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_linux_arm64.tar.gz) | 29.4 MiB | `native/linux/arm64` |
+| [dagger_v1.0.0_linux_armv7.tar.gz](https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_linux_armv7.tar.gz) | 30.2 MiB | `native/linux/arm` |
+| [dagger_v1.0.0_windows_amd64.zip](https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_windows_amd64.zip) | 33.0 MiB | `native/win/x64` |
+| [dagger_v1.0.0_windows_arm64.zip](https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_windows_arm64.zip) | 29.5 MiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -87,4 +87,4 @@ dagger 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:27:13Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:41:27Z._
