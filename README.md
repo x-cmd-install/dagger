@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,845 · **Forks**: 988 · **Open issues**: 3,871 · **Contributors**: 313
+- **Stars**: 16,847 · **Forks**: 988 · **Open issues**: 3,871 · **Contributors**: 313
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 8 | 198 | 112 | 7 | 39 | 1102 |
-| last60d | 2026-10-26 | 16 | 428 | 141 | 20 | 69 | 4091 |
-| 90d | 2026-09-26 | 32 | 775 | 166 | 37 | 82 | 5779 |
-| last180d | 2026-06-28 | 48 | 1240 | 188 | 125 | 136 | 8372 |
-| 360d | 2025-12-30 | 100 | 1867 | 191 | 252 | 182 | 9428 |
-| last720d | 2025-01-04 | 100 | 3287 | 196 | 752 | 182 | 10774 |
+| 30d | 2026-11-26 | 8 | 191 | 110 | 7 | 39 | 1102 |
+| last60d | 2026-10-27 | 16 | 403 | 140 | 18 | 69 | 4091 |
+| 90d | 2026-09-27 | 32 | 773 | 165 | 37 | 82 | 5779 |
+| last180d | 2026-06-29 | 48 | 1236 | 188 | 125 | 135 | 8372 |
+| 360d | 2025-12-31 | 100 | 1867 | 191 | 252 | 182 | 9428 |
+| last720d | 2025-01-05 | 100 | 3287 | 196 | 752 | 182 | 10774 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for dagger lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:56:19Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:51:52Z._
