@@ -14,15 +14,15 @@ x install dagger
 
 ## Code insight
 
-Total: **2,447,771** lines of code across **10089** files in the top 5 languages.
+Total: **2,455,551** lines of code across **10114** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,636,977 | 249,358 | 227,587 | 5731 |
-| Json | 317,582 | 0 | 11 | 2623 |
+| Go | 1,643,715 | 250,276 | 228,196 | 5756 |
+| Json | 317,584 | 0 | 11 | 2623 |
 | JavaScript | 107,568 | 1,569 | 573 | 37 |
-| Python | 73,341 | 1,418 | 9,504 | 823 |
-| TypeScript | 64,497 | 36,014 | 16,679 | 875 |
+| Python | 73,562 | 1,418 | 9,526 | 823 |
+| TypeScript | 64,826 | 36,160 | 16,787 | 875 |
 
 ## OpenSSF Scorecard
 
@@ -42,41 +42,41 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.0.0` (2026-12-21)
-- **Last commit**: 2026-12-29
+- **Latest**: `sdk/elixir/v1.0.1` (2026-12-30)
+- **Last commit**: 2026-12-31
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 16,890 · **Forks**: 994 · **Open issues**: 3,873 · **Contributors**: 313
+- **Stars**: 16,890 · **Forks**: 995 · **Open issues**: 3,875 · **Contributors**: 313
 
 ## Totals (cumulative)
 
-- **Releases**: 983 · **Merged PRs**: 8246 · **Open PRs**: 189 · **Closed issues**: 3690 · **Open issues**: 183 · **Commits**: 20351
+- **Releases**: 991 · **Merged PRs**: 8256 · **Open PRs**: 188 · **Closed issues**: 3690 · **Open issues**: 185 · **Commits**: 20413
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 8 | 205 | 96 | 7 | 40 | 1274 |
-| last60d | 2026-10-31 | 16 | 353 | 128 | 16 | 64 | 3504 |
-| 90d | 2026-10-01 | 24 | 710 | 152 | 34 | 82 | 5691 |
-| last180d | 2026-07-03 | 48 | 1242 | 181 | 125 | 134 | 8595 |
-| 360d | 2026-01-04 | 100 | 1883 | 184 | 251 | 183 | 9679 |
-| last720d | 2025-01-09 | 100 | 3284 | 188 | 746 | 183 | 11025 |
+| 30d | 2026-12-01 | 16 | 209 | 92 | 7 | 42 | 1336 |
+| last60d | 2026-11-01 | 24 | 360 | 126 | 16 | 66 | 3566 |
+| 90d | 2026-10-02 | 32 | 711 | 150 | 34 | 83 | 5753 |
+| last180d | 2026-07-04 | 56 | 1252 | 180 | 125 | 136 | 8657 |
+| 360d | 2026-01-05 | 100 | 1890 | 183 | 250 | 185 | 9741 |
+| last720d | 2025-01-10 | 100 | 3287 | 187 | 744 | 185 | 11081 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/dagger/dagger/releases/download/v1.0.0/checksums.txt) | 693 B | `other` |
-| [dagger_v1.0.0_darwin_amd64.tar.gz](https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_darwin_amd64.tar.gz) | 33.0 MiB | `native/darwin/x64` |
-| [dagger_v1.0.0_darwin_arm64.tar.gz](https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_darwin_arm64.tar.gz) | 30.6 MiB | `native/darwin/arm64` |
-| [dagger_v1.0.0_linux_amd64.tar.gz](https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_linux_amd64.tar.gz) | 32.5 MiB | `native/linux/x64` |
-| [dagger_v1.0.0_linux_arm64.tar.gz](https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_linux_arm64.tar.gz) | 29.4 MiB | `native/linux/arm64` |
-| [dagger_v1.0.0_linux_armv7.tar.gz](https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_linux_armv7.tar.gz) | 30.2 MiB | `native/linux/arm` |
-| [dagger_v1.0.0_windows_amd64.zip](https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_windows_amd64.zip) | 33.0 MiB | `native/win/x64` |
-| [dagger_v1.0.0_windows_arm64.zip](https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_windows_arm64.zip) | 29.5 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/dagger/dagger/releases/download/v1.0.1/checksums.txt) | 693 B | `other` |
+| [dagger_v1.0.1_darwin_amd64.tar.gz](https://github.com/dagger/dagger/releases/download/v1.0.1/dagger_v1.0.1_darwin_amd64.tar.gz) | 33.1 MiB | `native/darwin/x64` |
+| [dagger_v1.0.1_darwin_arm64.tar.gz](https://github.com/dagger/dagger/releases/download/v1.0.1/dagger_v1.0.1_darwin_arm64.tar.gz) | 30.7 MiB | `native/darwin/arm64` |
+| [dagger_v1.0.1_linux_amd64.tar.gz](https://github.com/dagger/dagger/releases/download/v1.0.1/dagger_v1.0.1_linux_amd64.tar.gz) | 32.6 MiB | `native/linux/x64` |
+| [dagger_v1.0.1_linux_arm64.tar.gz](https://github.com/dagger/dagger/releases/download/v1.0.1/dagger_v1.0.1_linux_arm64.tar.gz) | 29.5 MiB | `native/linux/arm64` |
+| [dagger_v1.0.1_linux_armv7.tar.gz](https://github.com/dagger/dagger/releases/download/v1.0.1/dagger_v1.0.1_linux_armv7.tar.gz) | 30.3 MiB | `native/linux/arm` |
+| [dagger_v1.0.1_windows_amd64.zip](https://github.com/dagger/dagger/releases/download/v1.0.1/dagger_v1.0.1_windows_amd64.zip) | 33.2 MiB | `native/win/x64` |
+| [dagger_v1.0.1_windows_arm64.zip](https://github.com/dagger/dagger/releases/download/v1.0.1/dagger_v1.0.1_windows_arm64.zip) | 29.7 MiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -87,4 +87,4 @@ Install metadata for dagger lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:14:00Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:14:05Z._
