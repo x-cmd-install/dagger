@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 693,
       "digest": "sha256:385147ff81eb265e4d55730b802fe4c070ebdabfb77c92b214ac19287782c6be",
-      "download_count": 272,
+      "download_count": 419,
       "created_at": "2026-12-30T23:21:30Z",
       "updated_at": "2026-12-30T23:21:30Z",
       "browser_download_url": "https://github.com/dagger/dagger/releases/download/v1.0.1/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 34750378,
       "digest": "sha256:2edf7afe5150edc7fc989e59d69d4a18444c74ca20d968d28e5e88fac924992a",
-      "download_count": 36,
+      "download_count": 64,
       "created_at": "2026-12-30T23:21:32Z",
       "updated_at": "2026-12-30T23:21:33Z",
       "browser_download_url": "https://github.com/dagger/dagger/releases/download/v1.0.1/dagger_v1.0.1_darwin_amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 32216071,
       "digest": "sha256:d25ab5b6da6dcf26e8f37734f664c019e84a4eb64239cfc358d32213ccdd1d2f",
-      "download_count": 53,
+      "download_count": 93,
       "created_at": "2026-12-30T23:21:32Z",
       "updated_at": "2026-12-30T23:21:33Z",
       "browser_download_url": "https://github.com/dagger/dagger/releases/download/v1.0.1/dagger_v1.0.1_darwin_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 34227356,
       "digest": "sha256:786a1e168683b44cbd98f7a1a53f22d5ee8883cdcfcf0bf99b62af702d80349f",
-      "download_count": 287,
+      "download_count": 535,
       "created_at": "2026-12-30T23:21:32Z",
       "updated_at": "2026-12-30T23:21:45Z",
       "browser_download_url": "https://github.com/dagger/dagger/releases/download/v1.0.1/dagger_v1.0.1_linux_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 30937433,
       "digest": "sha256:0406957995ae64066d90215cb7e8508e42a267c40c49e612753b989560809e4b",
-      "download_count": 53,
+      "download_count": 111,
       "created_at": "2026-12-30T23:21:32Z",
       "updated_at": "2026-12-30T23:21:33Z",
       "browser_download_url": "https://github.com/dagger/dagger/releases/download/v1.0.1/dagger_v1.0.1_linux_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 31794959,
       "digest": "sha256:e8ab5288806bbe7f1176060a79e109ab8abb15f08887f0e03c35c8a456092e29",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-30T23:21:32Z",
       "updated_at": "2026-12-30T23:21:33Z",
       "browser_download_url": "https://github.com/dagger/dagger/releases/download/v1.0.1/dagger_v1.0.1_linux_armv7.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 34788498,
       "digest": "sha256:6da4d1c50e4db4a5d10f6572fba7572b7bc9a18a379cd905b99193960ee8b0a7",
-      "download_count": 74,
+      "download_count": 114,
       "created_at": "2026-12-30T23:21:32Z",
       "updated_at": "2026-12-30T23:21:46Z",
       "browser_download_url": "https://github.com/dagger/dagger/releases/download/v1.0.1/dagger_v1.0.1_windows_amd64.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 31091084,
       "digest": "sha256:a66afefb670fa8a5bbaa7001848de4015d24c36464c45cf5c6fe9103ddf20415",
-      "download_count": 42,
+      "download_count": 63,
       "created_at": "2026-12-30T23:21:32Z",
       "updated_at": "2026-12-30T23:21:43Z",
       "browser_download_url": "https://github.com/dagger/dagger/releases/download/v1.0.1/dagger_v1.0.1_windows_arm64.zip"
